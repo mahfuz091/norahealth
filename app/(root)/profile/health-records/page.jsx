@@ -1,0 +1,14 @@
+import { RecordTable } from './_components/record-table'
+import { getAllRecordsAction } from '@/actions/record.action'
+
+const page = async () => {
+  const records = await getAllRecordsAction()
+
+  return (
+    <>
+      <RecordTable record={records?.records} />
+    </>
+  )
+}
+
+export default page
